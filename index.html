@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#080a0d">
+  <title>Максим Бондарчук — Backend Engineer в Авито</title>
+  <meta name="description" content="Middle Backend Engineer (E3) в Авито. Разрабатываю сервисы на Go. Мой стек, открытый код и личные проекты.">
+  <link rel="canonical" href="https://comoffmanscorp.github.io/">
+  <meta property="og:url" content="https://comoffmanscorp.github.io/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Максим Бондарчук — Backend Engineer в Авито">
+  <meta property="og:description" content="Go, PostgreSQL, Redis. Проекты, инженерные решения и код.">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:image" content="https://comoffmanscorp.github.io/assets/preview.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Максим Бондарчук. Backend Engineer в Авито.">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/mb.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/onest-cyrillic-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/onest-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="scene.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body id="top">
+  <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M5 12h14m-7-7 7 7-7 7"/></symbol>
+    <symbol id="up-right" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+    <symbol id="terminal" viewBox="0 0 24 24"><path d="m4 5 7 7-7 7m9-1h7"/></symbol>
+    <symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14m0-14L5 19"/></symbol>
+    <symbol id="menu" viewBox="0 0 24 24"><path d="M3 8h18M3 16h18"/></symbol>
+    <symbol id="plus" viewBox="0 0 24 24"><path d="M5 12h14m-7-7v14"/></symbol>
+    <symbol id="pause" viewBox="0 0 24 24"><path d="M8 5v14m8-14v14" stroke-width="3"/></symbol>
+    <symbol id="play" viewBox="0 0 24 24"><path d="M7 5v14l12-7Z" fill="currentColor"/></symbol>
+    <symbol id="icon-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="3"/><path d="M16 5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2"/></symbol>
+    <symbol id="telegram" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M20.9 3.8 2.4 11.1c-1.25.5-1.2 1.25-.15 1.57l4.7 1.46 10.83-6.86c.52-.31.99-.14.61.21l-8.74 7.89-.34 4.77c.53 0 .76-.23 1.05-.51l2.28-2.22 4.75 3.51c.87.48 1.5.24 1.72-.8l3.13-14.8c.32-1.3-.51-1.88-1.34-1.52Z"/></symbol>
+    <symbol id="github" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 .7a11.6 11.6 0 0 0-3.65 22.61c.58.11.79-.25.79-.56v-2.16c-3.24.71-3.92-1.37-3.92-1.37-.52-1.35-1.28-1.7-1.28-1.7-1.06-.73.08-.71.08-.71 1.17.09 1.79 1.21 1.79 1.21 1.04 1.77 2.72 1.26 3.38.96.1-.75.4-1.26.74-1.55-2.59-.29-5.31-1.29-5.31-5.75 0-1.27.46-2.31 1.2-3.13-.12-.29-.52-1.48.12-3.08 0 0 .98-.31 3.2 1.2a11.1 11.1 0 0 1 5.82 0c2.22-1.51 3.2-1.2 3.2-1.2.65 1.6.24 2.79.12 3.08.75.82 1.2 1.86 1.2 3.13 0 4.47-2.73 5.45-5.33 5.75.42.37.79 1.07.79 2.15v3.17c0 .31.21.67.8.56A11.61 11.61 0 0 0 12 .7Z"/></symbol>
+    <symbol id="logo" viewBox="0 0 62 32"><path fill="currentColor" fill-rule="evenodd" stroke="none" d="M1 29V3h6.8L16 16.4 24.2 3H31v26h-6.7V14.6L16 27.5 7.7 14.6V29zM35 3h14c9.1 0 11.2 8.7 6.1 12.5C62 19 59.8 29 50.3 29H35zm6.8 10.4h7.1a2.45 2.45 0 0 0 0-4.9h-7.1zm0 10.1h7.9a2.6 2.6 0 0 0 0-5.2h-7.9z"/></symbol>
+  </svg>
+  <a class="skip" href="#stack">Перейти к навыкам</a>
+  <main>
+    <section class="hero" aria-labelledby="name">
+      <div class="grid-bg"></div>
+      <header class="wrap header">
+        <a href="#top" class="brand"><svg class="icon" aria-hidden="true"><use href="#logo"/></svg><span>@comoffmans</span></a>
+        <nav id="nav" aria-label="Навигация">
+          <a href="#stack">Стек</a><a href="#projects">Проекты</a><a href="#contact">Контакты</a>
+        </nav>
+        <div class="header-actions">
+          <button class="console-open" aria-label="Открыть терминал" aria-haspopup="dialog"><svg class="icon"><use href="#terminal"/></svg><span>Терминал</span><kbd>⌘ K</kbd></button>
+          <button class="nav-toggle" aria-label="Меню" aria-expanded="false" aria-controls="nav"><svg class="icon"><use href="#menu"/></svg></button>
+        </div>
+      </header>
+      <div class="wrap hero-body">
+        <div class="intro">
+          <div class="location"><span class="dot"></span>Самара <span class="divider">/</span> <time id="clock">UTC+4</time></div>
+          <h1 id="name">Максим<br>Бондарчук<span>.</span></h1>
+          <p class="role"><span>Backend Engineer</span> <b title="Middle">E3</b> <span class="at">в</span>
+            <span class="avito"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="23" cy="8" r="8" fill="#97cf00"/><circle cx="9.5" cy="20.5" r="9.5" fill="#00aaff"/><circle cx="25" cy="24" r="6" fill="#ff4053"/><circle cx="9" cy="5" r="4.5" fill="#965eeb"/></svg>Авито</span>
+          </p>
+          <div class="cta">
+            <a class="btn primary" href="https://t.me/comoffmansik" target="_blank" rel="noopener noreferrer"><svg class="icon"><use href="#telegram"/></svg>Telegram</a>
+            <a class="btn secondary" href="https://github.com/ComoffmansCorp" target="_blank" rel="noopener noreferrer"><svg class="icon"><use href="#github"/></svg>GitHub<svg class="icon small"><use href="#up-right"/></svg></a>
+          </div>
+        </div>
+        <div class="art">
+          <canvas id="scene" aria-hidden="true"></canvas>
+          <div id="orbit" role="group" aria-label="Интерактивная 3D-фигура. Проведите по ней, чтобы повернуть, или нажмите, чтобы запустить волну."></div>
+        </div>
+      </div>
+      <div class="wrap hero-foot">
+        <a class="scroll" href="#stack"><svg class="icon"><use href="#arrow"/></svg>Листай вниз</a>
+        <div class="scenes">
+          <span class="figure-name" aria-live="polite"><span id="shape-n">01</span> <span class="divider">/</span> <span id="shape">Torus Knot</span></span>
+          <div class="transport">
+            <button type="button" class="prev" aria-label="Предыдущая фигура"><svg class="icon"><use href="#arrow"/></svg></button>
+            <button type="button" class="stop" aria-label="Приостановить анимацию"><svg class="icon"><use href="#pause"/></svg></button>
+            <button type="button" class="next" aria-label="Следующая фигура"><svg class="icon"><use href="#arrow"/></svg></button>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="stack" class="wrap block">
+      <div class="section-title"><h2>Стек и навыки</h2><span class="index">[ 01 ]</span></div>
+      <ul class="tech">
+        <li><img src="assets/icons/go.svg" alt="" class="go">Go</li>
+        <li><img src="assets/icons/postgresql.svg" alt="">PostgreSQL</li>
+        <li><img src="assets/icons/redis.svg" alt="">Redis</li>
+        <li><img src="assets/icons/docker.svg" alt="">Docker</li>
+        <li><img src="assets/icons/prometheus.svg" alt="">Prometheus</li>
+        <li><img src="assets/icons/grafana.svg" alt="">Grafana</li>
+      </ul>
+      <div class="skills">
+        <div class="topics">
+          <details name="skills" open>
+            <summary>Бэкенд на Go<svg class="icon"><use href="#plus"/></svg></summary>
+            <p>Проектирую REST API и пишу сервисы на Go. В чате «Мастерской» у каждого WebSocket-соединения своя очередь. Если клиент не успевает читать сообщения, остальные получают их без задержки.</p>
+          </details>
+          <details name="skills">
+            <summary>Данные и транзакции<svg class="icon"><use href="#plus"/></svg></summary>
+            <p>В PostgreSQL объединяю смену статуса заказа и запись в историю в одну транзакцию. Проверка статуса в UPDATE защищает от двойного назначения мастера. Для кэша и отзыва сессий использую Redis.</p>
+          </details>
+          <details name="skills">
+            <summary>Инфраструктура и метрики<svg class="icon"><use href="#plus"/></svg></summary>
+            <p>Поднимаю окружение в Docker Compose, настраиваю nginx и сбор метрик в Prometheus. В Grafana смотрю на частоту ошибок и p95 времени ответа по каждому маршруту API.</p>
+          </details>
+          <details name="skills">
+            <summary>Тестирование<svg class="icon"><use href="#plus"/></svg></summary>
+            <p>Пишу тесты на Go и проверяю изменения в GitHub Actions. В k6 повышаю нагрузку ступенями и на каждой слежу за временем ответа и долей ошибок.</p>
+          </details>
+        </div>
+        <div class="editor" id="editor">
+          <div class="editor-head"><span class="file"><svg class="icon"><use href="#terminal"/></svg><span id="filename">hub.go</span></span><span>Мастерская</span></div>
+          <pre tabindex="0" aria-label="Пример кода"><code id="snippet"></code></pre>
+          <div class="editor-bottom"><span id="language">Go</span><a id="source" href="https://github.com/ComoffmansCorp/consumer-maintenance-system" target="_blank" rel="noopener noreferrer">Исходный код<svg class="icon"><use href="#up-right"/></svg></a></div>
+        </div>
+      </div>
+    </section>
+    <section id="projects" class="wrap block">
+      <div class="section-title"><h2>Проекты</h2><span class="index">[ 02 ]</span></div>
+      <div class="project-grid">
+        <article>
+          <a class="cover" href="https://github.com/ComoffmansCorp/consumer-maintenance-system" target="_blank" rel="noopener noreferrer"><img src="assets/workshop.webp" width="960" height="600" alt="Репозиторий «Мастерской»" fetchpriority="low"></a>
+          <div class="project-body">
+            <h3>Мастерская</h3><span class="tags">Go · PostgreSQL · Vue · Kotlin</span>
+            <p>Маркетплейс бытовых услуг. Заказчик публикует задачу на сайте, мастер отвечает с телефона. Цена, чат и история заказа доступны обоим.</p>
+            <div class="links"><a href="https://github.com/ComoffmansCorp/consumer-maintenance-system" target="_blank" rel="noopener noreferrer">GitHub<svg class="icon"><use href="#up-right"/></svg></a><a href="https://github.com/ComoffmansCorp/consumer-maintenance-system/blob/beecafc4e14fda4b32a3c626bf02cb2d4f60e64c/internal/request/service.go#L231-L259" target="_blank" rel="noopener noreferrer">Транзакция<svg class="icon"><use href="#up-right"/></svg></a></div>
+          </div>
+        </article>
+        <article>
+          <a class="cover" href="https://comoffmanscorp.github.io/orebound/" target="_blank" rel="noopener noreferrer"><img src="assets/orebound.webp" width="960" height="600" fetchpriority="low" alt="Играть в OREBOUND"></a>
+          <div class="project-body">
+            <h3>OREBOUND</h3><span class="tags">JavaScript · Three.js · WebGL 2</span>
+            <p>Браузерная 3D-игра про автоматизацию фабрики. Сначала добываешь руду, потом строишь конвейеры и собираешь ракету. Симуляцию тестирую отдельно от графики.</p>
+            <div class="links"><a href="https://comoffmanscorp.github.io/orebound/" target="_blank" rel="noopener noreferrer">Играть<svg class="icon"><use href="#up-right"/></svg></a><a href="https://github.com/ComoffmansCorp/orebound" target="_blank" rel="noopener noreferrer">GitHub<svg class="icon"><use href="#up-right"/></svg></a></div>
+          </div>
+        </article>
+        <article>
+          <a class="cover" href="https://comoffmanscorp.github.io/styk-demo/" target="_blank" rel="noopener noreferrer"><img src="assets/styk.webp" width="960" height="600" fetchpriority="low" alt="Открыть демо «Стыка»"></a>
+          <div class="project-body">
+            <h3>Стык</h3><span class="tags">JavaScript · localStorage · iCalendar</span>
+            <p>Учебная биржа проектов для студентов. Для каждого проекта показываю, какие навыки студента пригодятся команде и чему он сможет научиться.</p>
+            <div class="links"><a href="https://comoffmanscorp.github.io/styk-demo/" target="_blank" rel="noopener noreferrer">Открыть демо<svg class="icon"><use href="#up-right"/></svg></a><a href="https://github.com/ComoffmansCorp/styk-demo" target="_blank" rel="noopener noreferrer">GitHub<svg class="icon"><use href="#up-right"/></svg></a></div>
+          </div>
+        </article>
+      </div>
+    </section>
+    <section id="contact" class="wrap block">
+      <div class="section-title"><h2>На связи<span>.</span></h2><span class="index">[ 03 ]</span></div>
+      <div class="contact-grid">
+        <a class="telegram-link" href="https://t.me/comoffmansik" target="_blank" rel="noopener noreferrer">@comoffmansik <svg class="icon"><use href="#up-right"/></svg></a>
+        <div class="mail"><a href="mailto:comoffmans@gmail.com">comoffmans@gmail.com</a><button aria-label="Скопировать почту" title="Скопировать почту" id="copy"><svg class="icon"><use href="#icon-copy"/></svg></button><span id="copied" role="status"></span></div>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap"><span>© <span id="year">2026</span> Максим Бондарчук</span><a href="#top">Наверх<svg class="icon"><use href="#arrow"/></svg></a></footer>
+  <dialog id="console" aria-labelledby="title-console">
+    <div class="editor-head"><span id="title-console" class="file"><svg class="icon"><use href="#terminal"/></svg>comoffmans@portfolio</span><button aria-label="Закрыть терминал"><svg class="icon"><use href="#close"/></svg></button></div>
+    <div id="log" role="log" aria-live="polite"></div>
+    <form id="cmd"><label for="command">~ $</label><input id="command" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" aria-label="Команда" placeholder="Введите команду" maxlength="80" autofocus><button type="submit" aria-label="Выполнить">↵</button></form>
+    <div class="quick" aria-label="Быстрые команды"><button>help</button><button>whoami</button><button>stack</button><button>projects</button><button>contact</button><button>scene</button><button>clear</button></div>
+  </dialog>
+  <noscript><style>.header-actions,.scenes,.editor,#copy{display:none}.skills{grid-template-columns:1fr}#nav{display:flex;position:static;background:none;flex-direction:row;gap:14px;font-size:12px;padding:0;border:0;box-shadow:none}#nav a{font-size:13px;padding:10px 0}.brand span{display:none}.art{background:url(assets/figure.webp) center/contain no-repeat}</style></noscript>
+</body>
+</html>
