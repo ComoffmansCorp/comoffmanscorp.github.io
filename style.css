@@ -48,7 +48,6 @@ h1,h2,h3{font-weight:610;letter-spacing:-.06em}
 h1{font-size:clamp(71px,7.36vw,119px);line-height:.958;letter-spacing:-.058em;margin-left:-.043em;padding-right:.065em;font-weight:635}
 h1 span,h2 span,.index,#shape-n,.telegram-link{color:var(--mint)}
 .role{font-size:clamp(21px,1.86vw,30px);letter-spacing:-.04em;line-height:1.45;gap:.42em;margin:clamp(21px,1.9vw,31px) 0 clamp(31px,2.85vw,51px);font-weight:450;color:#dce1e6}
-.role b{font:550 .63em/1.25 var(--mono);letter-spacing:-.035em;color:var(--mint);background:#66ffda0e;border:1px solid #66ffda44;border-radius:6px;padding:.18em .38em}
 .at{color:#a7b0b9}
 .avito{font-weight:650;letter-spacing:-.055em;gap:.24em;color:white}
 .avito svg{width:1.06em}
@@ -117,6 +116,16 @@ h3{font-size:clamp(26px,2.1vw,34px);line-height:1.2;letter-spacing:-.045em}
 article p{margin-bottom:14px}
 .links{margin-top:auto;gap:21px;font-weight:560;font-size:15px}
 .links a+a{color:#c3cdd5}
+#goforge{grid-column:1/-1;display:grid;grid-template-columns:minmax(300px,.8fr) minmax(0,1.2fr);align-items:center;gap:clamp(24px,4vw,70px);padding:clamp(26px,3vw,52px);border:1px solid #284040;border-radius:20px;background:radial-gradient(ellipse at 82% 18%,#194849,transparent 58%),#0c1418}
+#goforge .project-body{padding:0}
+#goforge h3{display:flex;align-items:center;gap:.22em;font-size:clamp(36px,3.8vw,60px)}
+#goforge h3 img{width:1.28em;height:1.28em;margin-left:-.08em}
+#goforge .tags{color:#91d6d3;font-size:14px;margin:14px 0 20px}
+#goforge p{max-width:44ch;font-size:clamp(15px,1.28vw,19px);color:#c3cdd5}
+#goforge .links{flex-wrap:wrap;gap:0 clamp(14px,1.7vw,28px)}
+#goforge .cover{border-color:#80c5c655;border-radius:12px;box-shadow:0 12px 35px #020b1080}
+#goforge .cover img{aspect-ratio:auto}
+#goforge .cover:hover img{transform:scale(1.02)}
 #contact{padding-bottom:clamp(84px,8vw,145px)}
 #contact .section-title{margin-bottom:26px}
 .telegram-link{font-size:clamp(41px,5vw,84px);font-weight:535;line-height:1.15;letter-spacing:-.065em;gap:.22em}
@@ -222,6 +231,11 @@ body:has(dialog[open]){overflow:hidden}
   .editor-head,.editor-bottom{font-size:11px}
   pre{font-size:clamp(11px,2.8vw,14px);padding:16px 12px;min-height:0}
   article{display:flex;align-items:stretch;gap:19px}
+  #goforge{display:flex;align-items:stretch;gap:16px;padding:clamp(16px,5vw,26px)}
+  #goforge .tags{font-size:12px;margin:10px 0 12px}
+  #goforge p{max-width:none}
+  #goforge .links{gap:0 14px;font-size:14px}
+  #goforge .links a{gap:3px}
   .tags{font-size:12px}
   article p{margin-bottom:8px}
   .links{font-size:15px}
@@ -241,6 +255,7 @@ body:has(dialog[open]){overflow:hidden}
 @media(max-width:360px){
   .btn{font-size:14px;gap:7px}.brand{gap:7px}.cta{gap:9px}
   .role{gap:.33em;font-size:4.7vw}
+  #goforge .links .icon{display:none}
   .transport{gap:5px}.transport button{width:38px;height:38px}
   .file{font-size:12px}
   .tech li{font-size:16px}

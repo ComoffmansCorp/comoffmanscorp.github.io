@@ -129,7 +129,7 @@ RETURNING id, client_id, service_id,
   const dialog=$('#console'), log=$('#log'), input=$('#command'), openButton=$('.console-open');
   const history=[];
   let historyPos=0;
-  const help='whoami    Обо мне\nstack     Технологии и код\nprojects  Личные проекты\ncontact   Связаться со мной\nscene     Сменить 3D-фигуру\nclear     Очистить терминал\nexit      Закрыть терминал';
+  const help='whoami    Обо мне\nstack     Технологии и код\nprojects  Личные проекты\ngoforge   Моя IDE для Go\ncontact   Связаться со мной\nscene     Сменить 3D-фигуру\nclear     Очистить терминал\nexit      Закрыть терминал';
   const commands = help.split('\n').map(x=>x.split(' ')[0]).concat('help');
   const mac=/Mac|iPhone|iPad/.test(navigator.platform);
   $('kbd').textContent=mac?'⌘ K':'Ctrl K';
@@ -145,7 +145,7 @@ RETURNING id, client_id, service_id,
   function showConsole(){
     menu(false);
     if (!log.childElementCount) {
-      line('Максим Бондарчук · Backend Engineer E3 в Авито');
+      line('Максим Бондарчук · Go-бэкендер в Авито');
       line('Выбери команду или введи её ниже.','input');
       line(help);
     }
@@ -162,12 +162,12 @@ RETURNING id, client_id, service_id,
     line('~ $ '+raw.trim(),'input');
     switch(cmd) {
       case 'whoami':
-        line('Максим Бондарчук · @comoffmans\nMiddle Backend Engineer (E3) в Авито. Самара, UTC+4.\nПишу сервисы на Go. В свободное время делаю маркетплейс услуг и игру про автоматизацию фабрики.');
+        line('Максим Бондарчук · @comoffmans\nGo-бэкендер в Авито. Самара, UTC+4.\nМои проекты — GoForge, Мастерская, OREBOUND и Стык.');
         break;
       case 'help': line(help); break;
       case 'clear': log.replaceChildren();break;
       case 'exit': dialog.close();return;
-      case 'stack': case 'projects': case 'contact': case 'scene':
+      case 'stack': case 'projects': case 'goforge': case 'contact': case 'scene':
         dialog.close();
         if(cmd==='scene') $('.next').click();
         document.getElementById(cmd==='scene'?'top':cmd).scrollIntoView();

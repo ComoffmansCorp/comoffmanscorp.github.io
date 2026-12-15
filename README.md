@@ -4,6 +4,13 @@
 
 Личное портфолио с интерактивной графикой на WebGL. Можно вращать фигуры, переключать их стрелками под сценой и открывать терминал сочетанием `⌘ K` или `Ctrl K`. Для устройств без WebGL есть версия на Canvas 2D.
 
+## Проекты
+
+- [GoForge](https://github.com/ComoffmansCorp/GoForge) — нативная IDE для Go на macOS, написанная на Rust и GPUI. [Интерактивный обзор](https://comoffmanscorp.github.io/ComoffmansCorp/goforge/) · [Релизы](https://github.com/ComoffmansCorp/GoForge/releases)
+- [Мастерская](https://github.com/ComoffmansCorp/consumer-maintenance-system) — маркетплейс бытовых услуг.
+- [OREBOUND](https://comoffmanscorp.github.io/orebound/) — браузерная игра про автоматизацию фабрики.
+- [Стык](https://comoffmanscorp.github.io/styk-demo/) — биржа проектов для студентов.
+
 ## Локальный запуск
 
 ```sh
