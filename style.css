@@ -135,6 +135,17 @@ article p{margin-bottom:14px}
 #copied{position:absolute;right:0;top:calc(100% + 3px);font:13px var(--mono);color:var(--mint)}
 footer{color:#99a5af;font-size:13px;min-height:100px;padding-bottom:env(safe-area-inset-bottom)}
 footer a{gap:10px}
+#analytics-settings[hidden],#analytics-notice[hidden]{display:none}
+#analytics-settings{min-height:44px;text-decoration:underline;text-underline-offset:4px;text-decoration-color:#58636d}
+#analytics-settings:hover{color:var(--mint)}
+#analytics-notice{position:fixed;z-index:6;bottom:max(16px,env(safe-area-inset-bottom));right:var(--gutter);width:min(394px,100% - var(--gutter)*2);max-height:calc(100dvh - 32px);overflow:auto;border:1px solid #334249;background:#10161cf7;box-shadow:0 12px 54px #0007;border-radius:18px;padding:20px;backdrop-filter:blur(15px)}
+#analytics-title{font-size:17px;font-weight:580;letter-spacing:-.02em}
+#analytics-notice p{font-size:14px;color:#bcc7ce;line-height:1.45;margin:5px 0 15px}
+.analytics-actions{display:flex;gap:10px}
+.analytics-actions button{flex:1;min-height:42px;border-radius:10px;font-size:14px;font-weight:550;border:1px solid #405057}
+.analytics-actions button:hover{border-color:var(--mint)}
+.analytics-actions [data-choice="yes"]{background:var(--mint);border-color:var(--mint);color:var(--bg)}
+body:has(#analytics-notice:not([hidden])){padding-bottom:240px}
 footer .icon{transform:rotate(-90deg);color:var(--mint);width:18px}
 body:has(dialog[open]){overflow:hidden}
 #console{color:var(--fg);margin:auto;width:min(640px,92vw);padding:0;max-height:88dvh;overflow:auto;box-shadow:0 34px 120px #000b}
@@ -242,7 +253,10 @@ body:has(dialog[open]){overflow:hidden}
   .contact-grid{flex-direction:column;gap:16px;align-items:flex-start}
   .telegram-link{font-size:clamp(33px,9vw,57px)}
   #contact{padding-bottom:64px}
-  footer{min-height:83px;font-size:11px}
+  footer{min-height:83px;font-size:11px;flex-wrap:wrap;padding-top:12px}
+  #analytics-settings{order:1;flex-basis:100%;justify-content:flex-start}
+  #analytics-notice{padding:16px;bottom:max(10px,env(safe-area-inset-bottom))}
+  #analytics-notice p{font-size:13px;margin:4px 0 12px}
   footer a{gap:6px}
 }
 @media(max-width:475px){

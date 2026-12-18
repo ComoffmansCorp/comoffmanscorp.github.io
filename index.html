@@ -20,7 +20,8 @@
   <link rel="icon" href="assets/mb.svg" type="image/svg+xml">
   <link rel="preload" href="assets/fonts/onest-cyrillic-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/onest-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css?v=analytics1">
+  <script defer src="analytics.js"></script>
   <script defer src="scene.js"></script>
   <script defer src="app.js"></script>
 </head>
@@ -61,8 +62,8 @@
             <span class="avito"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="23" cy="8" r="8" fill="#97cf00"/><circle cx="9.5" cy="20.5" r="9.5" fill="#00aaff"/><circle cx="25" cy="24" r="6" fill="#ff4053"/><circle cx="9" cy="5" r="4.5" fill="#965eeb"/></svg>Авито</span>
           </p>
           <div class="cta">
-            <a class="btn primary" href="https://t.me/comoffmansik" target="_blank" rel="noopener noreferrer"><svg class="icon"><use href="#telegram"/></svg>Telegram</a>
-            <a class="btn secondary" href="https://github.com/ComoffmansCorp" target="_blank" rel="noopener noreferrer"><svg class="icon"><use href="#github"/></svg>GitHub<svg class="icon small"><use href="#up-right"/></svg></a>
+            <a class="btn primary" data-metric="Telegram · Первый экран" href="https://t.me/comoffmansik" target="_blank" rel="noopener noreferrer"><svg class="icon"><use href="#telegram"/></svg>Telegram</a>
+            <a class="btn secondary" data-metric="Профиль GitHub" href="https://github.com/ComoffmansCorp" target="_blank" rel="noopener noreferrer"><svg class="icon"><use href="#github"/></svg>GitHub<svg class="icon small"><use href="#up-right"/></svg></a>
           </div>
         </div>
         <div class="art">
@@ -114,7 +115,7 @@
         <div class="editor" id="editor">
           <div class="editor-head"><span class="file"><svg class="icon"><use href="#terminal"/></svg><span id="filename">hub.go</span></span><span>Мастерская</span></div>
           <pre tabindex="0" aria-label="Пример кода"><code id="snippet"></code></pre>
-          <div class="editor-bottom"><span id="language">Go</span><a id="source" href="https://github.com/ComoffmansCorp/consumer-maintenance-system" target="_blank" rel="noopener noreferrer">Исходный код<svg class="icon"><use href="#up-right"/></svg></a></div>
+          <div class="editor-bottom"><span id="language">Go</span><a id="source" data-metric="Стек · Примеры кода" href="https://github.com/ComoffmansCorp/consumer-maintenance-system" target="_blank" rel="noopener noreferrer">Исходный код<svg class="icon"><use href="#up-right"/></svg></a></div>
         </div>
       </div>
     </section>
@@ -127,37 +128,37 @@
             <span class="tags">Rust · GPUI · macOS</span>
             <p>Нативная IDE для Go. В одном окне можно открыть несколько модулей, найти функцию двойным нажатием Shift и перейти к изменённой строке из панели Live&nbsp;Changes.</p>
             <div class="links">
-              <a href="https://comoffmanscorp.github.io/ComoffmansCorp/goforge/" target="_blank" rel="noopener noreferrer">Обзор IDE<svg class="icon"><use href="#up-right"/></svg></a>
-              <a href="https://github.com/ComoffmansCorp/GoForge" target="_blank" rel="noopener noreferrer">GitHub<svg class="icon"><use href="#up-right"/></svg></a>
-              <a href="https://github.com/ComoffmansCorp/GoForge/releases" target="_blank" rel="noopener noreferrer">Релизы<svg class="icon"><use href="#up-right"/></svg></a>
+              <a data-metric="GoForge · Обзор IDE" href="https://comoffmanscorp.github.io/ComoffmansCorp/goforge/" target="_blank" rel="noopener noreferrer">Обзор IDE<svg class="icon"><use href="#up-right"/></svg></a>
+              <a data-metric="GoForge · GitHub" href="https://github.com/ComoffmansCorp/GoForge" target="_blank" rel="noopener noreferrer">GitHub<svg class="icon"><use href="#up-right"/></svg></a>
+              <a data-metric="GoForge · Релизы" href="https://github.com/ComoffmansCorp/GoForge/releases" target="_blank" rel="noopener noreferrer">Релизы<svg class="icon"><use href="#up-right"/></svg></a>
             </div>
           </div>
-          <a class="cover" href="https://comoffmanscorp.github.io/ComoffmansCorp/goforge/" target="_blank" rel="noopener noreferrer">
+          <a class="cover" data-metric="GoForge · Обзор IDE" href="https://comoffmanscorp.github.io/ComoffmansCorp/goforge/" target="_blank" rel="noopener noreferrer">
             <img src="assets/goforge.webp" width="1320" height="840" alt="Открыть обзор GoForge. Редактор с панелью Live Changes и подсветкой изменённых строк" loading="lazy">
           </a>
         </article>
         <article>
-          <a class="cover" href="https://github.com/ComoffmansCorp/consumer-maintenance-system" target="_blank" rel="noopener noreferrer"><img src="assets/workshop.webp" width="960" height="600" alt="Репозиторий «Мастерской»" fetchpriority="low"></a>
+          <a class="cover" data-metric="Мастерская · GitHub" href="https://github.com/ComoffmansCorp/consumer-maintenance-system" target="_blank" rel="noopener noreferrer"><img src="assets/workshop.webp" width="960" height="600" alt="Репозиторий «Мастерской»" fetchpriority="low"></a>
           <div class="project-body">
             <h3>Мастерская</h3><span class="tags">Go · PostgreSQL · Vue · Kotlin</span>
             <p>Маркетплейс бытовых услуг. Заказчик публикует задачу на сайте, мастер отвечает с телефона. Цена, чат и история заказа доступны обоим.</p>
-            <div class="links"><a href="https://github.com/ComoffmansCorp/consumer-maintenance-system" target="_blank" rel="noopener noreferrer">GitHub<svg class="icon"><use href="#up-right"/></svg></a><a href="https://github.com/ComoffmansCorp/consumer-maintenance-system/blob/beecafc4e14fda4b32a3c626bf02cb2d4f60e64c/internal/request/service.go#L231-L259" target="_blank" rel="noopener noreferrer">Транзакция<svg class="icon"><use href="#up-right"/></svg></a></div>
+            <div class="links"><a data-metric="Мастерская · GitHub" href="https://github.com/ComoffmansCorp/consumer-maintenance-system" target="_blank" rel="noopener noreferrer">GitHub<svg class="icon"><use href="#up-right"/></svg></a><a data-metric="Мастерская · Транзакция" href="https://github.com/ComoffmansCorp/consumer-maintenance-system/blob/beecafc4e14fda4b32a3c626bf02cb2d4f60e64c/internal/request/service.go#L231-L259" target="_blank" rel="noopener noreferrer">Транзакция<svg class="icon"><use href="#up-right"/></svg></a></div>
           </div>
         </article>
         <article>
-          <a class="cover" href="https://comoffmanscorp.github.io/orebound/" target="_blank" rel="noopener noreferrer"><img src="assets/orebound.webp" width="960" height="600" fetchpriority="low" alt="Играть в OREBOUND"></a>
+          <a class="cover" data-metric="OREBOUND · Играть" href="https://comoffmanscorp.github.io/orebound/" target="_blank" rel="noopener noreferrer"><img src="assets/orebound.webp" width="960" height="600" fetchpriority="low" alt="Играть в OREBOUND"></a>
           <div class="project-body">
             <h3>OREBOUND</h3><span class="tags">JavaScript · Three.js · WebGL 2</span>
             <p>Браузерная 3D-игра про автоматизацию фабрики. Сначала добываешь руду, потом строишь конвейеры и собираешь ракету. Симуляцию тестирую отдельно от графики.</p>
-            <div class="links"><a href="https://comoffmanscorp.github.io/orebound/" target="_blank" rel="noopener noreferrer">Играть<svg class="icon"><use href="#up-right"/></svg></a><a href="https://github.com/ComoffmansCorp/orebound" target="_blank" rel="noopener noreferrer">GitHub<svg class="icon"><use href="#up-right"/></svg></a></div>
+            <div class="links"><a data-metric="OREBOUND · Играть" href="https://comoffmanscorp.github.io/orebound/" target="_blank" rel="noopener noreferrer">Играть<svg class="icon"><use href="#up-right"/></svg></a><a data-metric="OREBOUND · GitHub" href="https://github.com/ComoffmansCorp/orebound" target="_blank" rel="noopener noreferrer">GitHub<svg class="icon"><use href="#up-right"/></svg></a></div>
           </div>
         </article>
         <article>
-          <a class="cover" href="https://comoffmanscorp.github.io/styk-demo/" target="_blank" rel="noopener noreferrer"><img src="assets/styk.webp" width="960" height="600" fetchpriority="low" alt="Открыть демо «Стыка»"></a>
+          <a class="cover" data-metric="Стык · Демо" href="https://comoffmanscorp.github.io/styk-demo/" target="_blank" rel="noopener noreferrer"><img src="assets/styk.webp" width="960" height="600" fetchpriority="low" alt="Открыть демо «Стыка»"></a>
           <div class="project-body">
             <h3>Стык</h3><span class="tags">JavaScript · localStorage · iCalendar</span>
             <p>Учебная биржа проектов для студентов. Для каждого проекта показываю, какие навыки студента пригодятся команде и чему он сможет научиться.</p>
-            <div class="links"><a href="https://comoffmanscorp.github.io/styk-demo/" target="_blank" rel="noopener noreferrer">Открыть демо<svg class="icon"><use href="#up-right"/></svg></a><a href="https://github.com/ComoffmansCorp/styk-demo" target="_blank" rel="noopener noreferrer">GitHub<svg class="icon"><use href="#up-right"/></svg></a></div>
+            <div class="links"><a data-metric="Стык · Демо" href="https://comoffmanscorp.github.io/styk-demo/" target="_blank" rel="noopener noreferrer">Открыть демо<svg class="icon"><use href="#up-right"/></svg></a><a data-metric="Стык · GitHub" href="https://github.com/ComoffmansCorp/styk-demo" target="_blank" rel="noopener noreferrer">GitHub<svg class="icon"><use href="#up-right"/></svg></a></div>
           </div>
         </article>
       </div>
@@ -165,16 +166,30 @@
     <section id="contact" class="wrap block">
       <div class="section-title"><h2>На связи<span>.</span></h2><span class="index">[ 03 ]</span></div>
       <div class="contact-grid">
-        <a class="telegram-link" href="https://t.me/comoffmansik" target="_blank" rel="noopener noreferrer">@comoffmansik <svg class="icon"><use href="#up-right"/></svg></a>
-        <div class="mail"><a href="mailto:comoffmans@gmail.com">comoffmans@gmail.com</a><button aria-label="Скопировать почту" title="Скопировать почту" id="copy"><svg class="icon"><use href="#icon-copy"/></svg></button><span id="copied" role="status"></span></div>
+        <a class="telegram-link" data-metric="Telegram · Контакты" href="https://t.me/comoffmansik" target="_blank" rel="noopener noreferrer">@comoffmansik <svg class="icon"><use href="#up-right"/></svg></a>
+        <div class="mail"><a data-metric="Почта · Написать" href="mailto:comoffmans@gmail.com">comoffmans@gmail.com</a><button data-metric="Почта · Кнопка копирования" aria-label="Скопировать почту" title="Скопировать почту" id="copy"><svg class="icon"><use href="#icon-copy"/></svg></button><span id="copied" role="status"></span></div>
       </div>
     </section>
   </main>
-  <footer class="wrap"><span>© <span id="year">2026</span> Максим Бондарчук</span><a href="#top">Наверх<svg class="icon"><use href="#arrow"/></svg></a></footer>
-  <dialog id="console" aria-labelledby="title-console">
+  <footer class="wrap">
+    <span>© <span id="year">2026</span> Максим Бондарчук</span>
+    <button id="analytics-settings" aria-controls="analytics-notice" aria-expanded="false" hidden>Аналитика</button>
+    <a href="#top">Наверх<svg class="icon"><use href="#arrow"/></svg></a>
+  </footer>
+  <aside id="analytics-notice" aria-labelledby="analytics-title" hidden>
+    <div>
+      <strong id="analytics-title">Разрешить аналитику?</strong>
+      <p>Яндекс Метрика использует cookie для подсчёта визитов и переходов по ссылкам. Выбор можно изменить внизу страницы.</p>
+    </div>
+    <div class="analytics-actions">
+      <button data-choice="no">Отказаться</button>
+      <button data-choice="yes">Разрешить</button>
+    </div>
+  </aside>
+  <dialog id="console" class="ym-hide-content" aria-labelledby="title-console">
     <div class="editor-head"><span id="title-console" class="file"><svg class="icon"><use href="#terminal"/></svg>comoffmans@portfolio</span><button aria-label="Закрыть терминал"><svg class="icon"><use href="#close"/></svg></button></div>
     <div id="log" role="log" aria-live="polite"></div>
-    <form id="cmd"><label for="command">~ $</label><input id="command" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" aria-label="Команда" placeholder="Введите команду" maxlength="80" autofocus><button type="submit" aria-label="Выполнить">↵</button></form>
+    <form id="cmd" class="ym-disable-submit"><label for="command">~ $</label><input id="command" class="ym-disable-keys" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" aria-label="Команда" placeholder="Введите команду" maxlength="80" autofocus><button type="submit" aria-label="Выполнить">↵</button></form>
     <div class="quick" aria-label="Быстрые команды"><button>help</button><button>whoami</button><button>stack</button><button>projects</button><button>goforge</button><button>contact</button><button>scene</button><button>clear</button></div>
   </dialog>
   <noscript><style>.header-actions,.scenes,.editor,#copy{display:none}.skills{grid-template-columns:1fr}#nav{display:flex;position:static;background:none;flex-direction:row;gap:14px;font-size:12px;padding:0;border:0;box-shadow:none}#nav a{font-size:13px;padding:10px 0}.brand span{display:none}.art{background:url(assets/figure.webp) center/contain no-repeat}</style></noscript>
