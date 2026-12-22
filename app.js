@@ -1,6 +1,7 @@
 (() => {
   'use strict';
   const $ = sel => document.querySelector(sel);
+  if (location.hash === '#goforge') location.replace('#allforge');
   const clock = $('#clock');
   const samara = new Intl.DateTimeFormat('ru-RU', {timeZone:'Europe/Samara',hour:'2-digit',minute:'2-digit',second:'2-digit'});
   function tick() {
@@ -129,7 +130,7 @@ RETURNING id, client_id, service_id,
   const dialog=$('#console'), log=$('#log'), input=$('#command'), openButton=$('.console-open');
   const history=[];
   let historyPos=0;
-  const help='whoami    Обо мне\nstack     Технологии и код\nprojects  Личные проекты\ngoforge   Моя IDE для Go\ncontact   Связаться со мной\nscene     Сменить 3D-фигуру\nclear     Очистить терминал\nexit      Закрыть терминал';
+  const help='whoami    Обо мне\nstack     Технологии и код\nprojects  Личные проекты\nallforge  IDE для macOS\ncontact   Связаться со мной\nscene     Сменить 3D-фигуру\nclear     Очистить терминал\nexit      Закрыть терминал';
   const commands = help.split('\n').map(x=>x.split(' ')[0]).concat('help');
   const mac=/Mac|iPhone|iPad/.test(navigator.platform);
   $('kbd').textContent=mac?'⌘ K':'Ctrl K';
@@ -162,12 +163,12 @@ RETURNING id, client_id, service_id,
     line('~ $ '+raw.trim(),'input');
     switch(cmd) {
       case 'whoami':
-        line('Максим Бондарчук · @comoffmans\nGo-бэкендер в Авито. Самара, UTC+4.\nМои проекты — GoForge, Мастерская, OREBOUND и Стык.');
+        line('Максим Бондарчук · @comoffmans\nGo-бэкендер в Авито. Самара, UTC+4.\nМои проекты — AllForge, Мастерская, OREBOUND и Стык.');
         break;
       case 'help': line(help); break;
       case 'clear': log.replaceChildren();break;
       case 'exit': dialog.close();return;
-      case 'stack': case 'projects': case 'goforge': case 'contact': case 'scene':
+      case 'stack': case 'projects': case 'allforge': case 'contact': case 'scene':
         dialog.close();
         if(cmd==='scene') $('.next').click();
         document.getElementById(cmd==='scene'?'top':cmd).scrollIntoView();

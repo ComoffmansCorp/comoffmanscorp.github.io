@@ -5,14 +5,14 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#080a0d">
   <title>Максим Бондарчук — Go-бэкендер в Авито</title>
-  <meta name="description" content="Go-бэкендер в Авито. Мои проекты, код и стек. GoForge — нативная IDE для Go на macOS.">
+  <meta name="description" content="Go-бэкендер в Авито. Мои проекты, код и стек. AllForge — нативная IDE для macOS с терминальными агентами и ревью кода.">
   <link rel="canonical" href="https://comoffmans.is-a.dev/">
   <meta property="og:url" content="https://comoffmans.is-a.dev/">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Максим Бондарчук — Go-бэкендер в Авито">
-  <meta property="og:description" content="GoForge, Мастерская, OREBOUND и Стык. Мои проекты и открытый код.">
+  <meta property="og:description" content="AllForge, Мастерская, OREBOUND и Стык. Мои проекты и открытый код.">
   <meta property="og:locale" content="ru_RU">
-  <meta property="og:image" content="https://comoffmans.is-a.dev/assets/preview.jpg?v=2">
+  <meta property="og:image" content="https://comoffmans.is-a.dev/assets/preview.jpg?v=3">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Максим Бондарчук. Go-бэкендер в Авито.">
@@ -20,10 +20,10 @@
   <link rel="icon" href="assets/mb.svg" type="image/svg+xml">
   <link rel="preload" href="assets/fonts/onest-cyrillic-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/onest-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="style.css?v=analytics1">
-  <script defer src="analytics.js"></script>
+  <link rel="stylesheet" href="style.css?v=allforge">
   <script defer src="scene.js"></script>
-  <script defer src="app.js"></script>
+  <script defer src="app.js?v=allforge"></script>
+  <script defer src="analytics.js"></script>
 </head>
 <body id="top">
   <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
@@ -122,19 +122,19 @@
     <section id="projects" class="wrap block">
       <div class="section-title"><h2>Проекты</h2><span class="index">[ 02 ]</span></div>
       <div class="project-grid">
-        <article id="goforge">
+        <article id="allforge">
           <div class="project-body">
-            <h3><img src="assets/goforge.svg" alt="" width="56" height="56">GoForge</h3>
+            <h3><img src="assets/allforge.svg" alt="" width="56" height="56">AllForge</h3>
             <span class="tags">Rust · GPUI · macOS</span>
-            <p>Нативная IDE для Go. В одном окне можно открыть несколько модулей, найти функцию двойным нажатием Shift и перейти к изменённой строке из панели Live&nbsp;Changes.</p>
+            <p>IDE для macOS с 26 языковыми профилями. В одном окне можно писать код, ставить задачи агентам и оставлять замечания к строкам в Git.</p>
             <div class="links">
-              <a data-metric="GoForge · Обзор IDE" href="https://comoffmanscorp.github.io/ComoffmansCorp/goforge/" target="_blank" rel="noopener noreferrer">Обзор IDE<svg class="icon"><use href="#up-right"/></svg></a>
-              <a data-metric="GoForge · GitHub" href="https://github.com/ComoffmansCorp/GoForge" target="_blank" rel="noopener noreferrer">GitHub<svg class="icon"><use href="#up-right"/></svg></a>
-              <a data-metric="GoForge · Релизы" href="https://github.com/ComoffmansCorp/GoForge/releases" target="_blank" rel="noopener noreferrer">Релизы<svg class="icon"><use href="#up-right"/></svg></a>
+              <a data-metric="AllForge · Обзор IDE" href="https://comoffmans.is-a.dev/ComoffmansCorp/allforge/" target="_blank" rel="noopener noreferrer">Обзор IDE<svg class="icon"><use href="#up-right"/></svg></a>
+              <a data-metric="AllForge · GitHub" href="https://github.com/ComoffmansCorp/AllForge" target="_blank" rel="noopener noreferrer">GitHub<svg class="icon"><use href="#up-right"/></svg></a>
+              <a data-metric="AllForge · Релизы" href="https://github.com/ComoffmansCorp/AllForge/releases" target="_blank" rel="noopener noreferrer">Релизы<svg class="icon"><use href="#up-right"/></svg></a>
             </div>
           </div>
-          <a class="cover" data-metric="GoForge · Обзор IDE" href="https://comoffmanscorp.github.io/ComoffmansCorp/goforge/" target="_blank" rel="noopener noreferrer">
-            <img src="assets/goforge.webp" width="1320" height="840" alt="Открыть обзор GoForge. Редактор с панелью Live Changes и подсветкой изменённых строк" loading="lazy">
+          <a class="cover" data-metric="AllForge · Обзор IDE" href="https://comoffmans.is-a.dev/ComoffmansCorp/allforge/" target="_blank" rel="noopener noreferrer">
+            <img src="assets/allforge.webp" width="1320" height="840" alt="Открыть обзор AllForge. Редактор кода с проектом на Python" loading="lazy">
           </a>
         </article>
         <article>
@@ -190,7 +190,7 @@
     <div class="editor-head"><span id="title-console" class="file"><svg class="icon"><use href="#terminal"/></svg>comoffmans@portfolio</span><button aria-label="Закрыть терминал"><svg class="icon"><use href="#close"/></svg></button></div>
     <div id="log" role="log" aria-live="polite"></div>
     <form id="cmd" class="ym-disable-submit"><label for="command">~ $</label><input id="command" class="ym-disable-keys" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" aria-label="Команда" placeholder="Введите команду" maxlength="80" autofocus><button type="submit" aria-label="Выполнить">↵</button></form>
-    <div class="quick" aria-label="Быстрые команды"><button>help</button><button>whoami</button><button>stack</button><button>projects</button><button>goforge</button><button>contact</button><button>scene</button><button>clear</button></div>
+    <div class="quick" aria-label="Быстрые команды"><button>help</button><button>whoami</button><button>stack</button><button>projects</button><button>allforge</button><button>contact</button><button>scene</button><button>clear</button></div>
   </dialog>
   <noscript><style>.header-actions,.scenes,.editor,#copy{display:none}.skills{grid-template-columns:1fr}#nav{display:flex;position:static;background:none;flex-direction:row;gap:14px;font-size:12px;padding:0;border:0;box-shadow:none}#nav a{font-size:13px;padding:10px 0}.brand span{display:none}.art{background:url(assets/figure.webp) center/contain no-repeat}</style></noscript>
 </body>

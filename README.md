@@ -6,7 +6,7 @@
 
 ## Проекты
 
-- [GoForge](https://github.com/ComoffmansCorp/GoForge) — нативная IDE для Go на macOS, написанная на Rust и GPUI. [Интерактивный обзор](https://comoffmanscorp.github.io/ComoffmansCorp/goforge/) · [Релизы](https://github.com/ComoffmansCorp/GoForge/releases)
+- [AllForge](https://github.com/ComoffmansCorp/AllForge) — нативная IDE для macOS на Rust и GPUI. В одном окне доступны 26 языковых профилей, терминальные агенты и ревью изменений Git. [Интерактивный обзор](https://comoffmans.is-a.dev/ComoffmansCorp/allforge/) · [Релизы](https://github.com/ComoffmansCorp/AllForge/releases)
 - [Мастерская](https://github.com/ComoffmansCorp/consumer-maintenance-system) — маркетплейс бытовых услуг.
 - [OREBOUND](https://comoffmanscorp.github.io/orebound/) — браузерная игра про автоматизацию фабрики.
 - [Стык](https://comoffmanscorp.github.io/styk-demo/) — биржа проектов для студентов.
